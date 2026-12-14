@@ -1,0 +1,288 @@
+{
+  "C_Cpp.default.compilerPath": "/usr/bin/gcc-13",
+  "redhat.telemetry.enabled": false,
+
+  "files.autoSave": "afterDelay",
+
+  "mssql.connectionGroups": [
+    {
+      "name": "ROOT",
+      "id": "D09EA130-CA79-4891-97ED-4139EFB2513F"
+    }
+  ],
+  "mssql.autoDisableNonTSqlLanguageService": false,
+
+  "python.analysis.typeCheckingMode": "standard",
+
+  "explorer.confirmPasteNative": false,
+
+  "java.semanticHighlighting.enabled": true,
+
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "Dark Modern",
+
+  "workbench.colorCustomizations": {
+    "editor.background": "#000000",
+    "editor.foreground": "#ffbfbf",
+    "editor.selectionBackground": "#400000",
+    "editor.lineHighlightBackground": "#400000",
+    "editorLineNumber.foreground": "#404040",
+    "editorLineNumber.activeForeground": "#bfbfbf",
+    "editorGroupHeader.tabsBackground": "#000000",
+    "tab.activeBackground": "#400000",
+    "tab.inactiveBackground": "#000000",
+    "tab.activeForeground": "#ffffff",
+    "tab.inactiveForeground": "#808080",
+    "sideBar.background": "#000000",
+    "sideBar.foreground": "#bfbfbf",
+    "statusBar.background": "#000000",
+    "statusBar.foreground": "#ffffff",
+    "panel.background": "#000000",
+    "panel.border": "#ff0000",
+    "panelTitle.activeForeground": "#ffffff",
+    "panelTitle.inactiveForeground": "#ffffff",
+    "terminal.background": "#000000",
+    "terminal.foreground": "#ffffff",
+    "terminalCursor.background": "#ffffff",
+    "terminalCursor.foreground": "#ff0000",
+    "activityBar.background": "#000000",
+    "activityBar.foreground": "#ffffff",
+    "activityBar.inactiveForeground": "#808080",
+    "activityBarBadge.background": "#800000",
+    "activityBarBadge.foreground": "#ffffff",
+    "minimap.background": "#000000",
+    "minimap.selectionHighlight": "#40000080",
+    "editorCursor.foreground": "#ff0000",
+    "editor.selectionHighlightBackground": "#30000080",
+    "editorGroup.border": "#400000"
+  },
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+
+      {
+        "name": "Default text",
+        "scope": "source.python",
+        "settings": {
+          "foreground": "#bf4040"
+        }
+      },
+
+      {
+        "name": "Property names",
+        "scope": [
+          "support.type.property-name",
+          "variable.other.property"
+        ],
+        "settings": {
+          "foreground": "#bf0000"
+        }
+      },
+
+      {
+        "name": "Keywords",
+        "scope": [
+          "keyword",
+          "storage.type"
+        ],
+        "settings": {
+          "foreground": "#bf0000",
+          "fontStyle": "bold"
+        }
+      },
+
+      {
+        "name": "Control keywords",
+        "scope": [
+          "keyword.control"
+        ],
+        "settings": {
+          "foreground": "#bf0000",
+          "fontStyle": "bold"
+        }
+      },
+
+      {
+        "name": "Operators",
+        "scope": [
+          "keyword.operator"
+        ],
+        "settings": {
+          "foreground": "#bfbfbf"
+        }
+      },
+
+      {
+        "name": "Strings",
+        "scope": [
+          "string",
+          "string.quoted",
+          "meta.fstring"
+        ],
+        "settings": {
+          "foreground": "#40bfbf"
+        }
+      },
+
+      {
+        "name": "Comments",
+        "scope": [
+          "comment"
+        ],
+        "settings": {
+          "foreground": "#808080",
+          "fontStyle": "italic"
+        }
+      },
+
+      {
+        "name": "Numbers",
+        "scope": [
+          "constant.numeric",
+          "constant.numeric.integer",
+          "constant.numeric.float"
+        ],
+        "settings": {
+          "foreground": "#8080ff"
+        }
+      },
+
+      {
+        "name": "Boolean / language constants",
+        "scope": [
+          "constant.language"
+        ],
+        "settings": {
+          "foreground": "#ff0080",
+          "fontStyle": "bold"
+        }
+      },
+
+      {
+        "name": "Functions",
+        "scope": [
+          "entity.name.function",
+          "support.function"
+        ],
+        "settings": {
+          "foreground": "#ff4040"
+        }
+      },
+
+      {
+        "name": "Function calls",
+        "scope": [
+          "meta.function-call",
+          "meta.function-call.generic"
+        ],
+        "settings": {
+          "foreground": "#bf4080"
+        }
+      },
+
+      {
+        "name": "Classes / Types",
+        "scope": [
+          "entity.name.type",
+          "entity.name.class",
+          "entity.name.type.class",
+          "entity.name.type",
+          "entity.name.class",
+          "meta.class"
+        ],
+        "settings": {
+          "foreground": "#40bfbf"
+        }
+      },
+
+      {
+        "name": "Variables",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.readwrite",
+          "variable.other.local"
+        ],
+        "settings": {
+          "foreground": "#bf6060"
+        }
+      },
+
+      {
+        "name": "Parameters",
+        "scope": [
+          "variable.parameter",
+          "variable.parameter.function",
+          "variable.parameter.function.language",
+          "variable.parameter.function.language.python"
+        ],
+        "settings": {
+          "foreground": "#ff0055"
+        }
+      },
+
+      {
+        "name": "Escape characters",
+        "scope": [
+          "constant.character.escape"
+        ],
+        "settings": {
+          "foreground": "#ffcc88"
+        }
+      },
+
+      {
+        "name": "Modifiers",
+        "scope": [
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#ff3333",
+          "fontStyle": "bold"
+        }
+      },
+
+      {
+        "name": "Types",
+        "scope": [
+          "support.type",
+          "entity.name.type",
+          "storage.type"
+        ],
+        "settings": {
+          "foreground": "#bf0000"
+        }
+      },
+
+      {
+        "name": "Self / language special variables",
+        "scope": [
+          "variable.language",
+          "variable.language.special",
+          "variable.language.special.self"
+        ],
+        "settings": {
+          "foreground": "#ff6060",
+          "fontStyle": "italic"
+        }
+      }
+,
+    {
+        "name": "Java Package, Imports and Modifiers",
+        "scope": [
+          "storage.modifier.import.java",
+          "meta.import.java",
+          "storage.type.java",
+          "storage.modifier.package.java",
+          "meta.package.java",
+          "storage.modifier.import.java",
+          "meta.import.java"
+        ],
+        "settings": {
+          "foreground": "#808080",
+          "fontStyle": ""
+        }
+      }
+
+    ]
+  }
+}

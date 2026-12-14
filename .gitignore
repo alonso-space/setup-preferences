@@ -1,0 +1,66 @@
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+*.ovpn
+*.gpg
+*.asc
+.netrc
+.pgpass
+*credentials*
+*secret*
+keyrings/
+*.keyring
+
+# Historiales y registros
+.bash_history
+.zsh_history
+.psql_history
+*.log
+logs/
+quarantine/
+
+# Comprimidos y exportaciones sin revisar
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.*
+.netbeans/
+.mozilla/
+.thunderbird/
+
+# Respaldos y temporales
+*.bak
+*.bak-*
+*.old
+*.tmp
+*.swp
+*.swo
+*~
+
+# Entornos y dependencias
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.directory
+.Trash-*/
+.vscode/
+.idea/
+*.patch
+*.diff

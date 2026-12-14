@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Desktop Launcher Example
+Comment=example of a desktop launcher, find it on /home/$USER/.local/share/applications/
+Exec=
+Icon=
+Terminal=false
+Categories=;
