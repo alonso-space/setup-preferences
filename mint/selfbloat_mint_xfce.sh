@@ -4,8 +4,8 @@ echo "My own Bloat hehe. Date: 16.6.26"
 
 sudo apt update && sudo apt upgrade -y
 
-# utils and flash games
-sudo apt install -y cava curl neofetch htop vlc nsnake bastet ninvaders moon-buggy greed pacman4console oneko qalc python3 python3-pip python3-venv openjdk-21-jdk
+# utilidades
+sudo apt install -y cava curl neofetch htop vlc qalc python3 python3-pip python3-venv openjdk-21-jdk
 
 sudo update-alternatives --config java
 
@@ -17,7 +17,6 @@ curl -fsS https://dl.brave.com/install.sh | sh
 sudo apt install -y flatpak
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 flatpak install -y --noninteractive flathub org.vinegarhq.Sober
-flatpak install -y --noninteractive flathub io.mrarm.mcpelauncher
 
 # git
 sudo apt install -y git
